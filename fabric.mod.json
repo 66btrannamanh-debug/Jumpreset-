@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "jumpreset",
+  "version": "${version}",
+  "name": "Jump Reset",
+  "description": "Tu dong nhay khi bi nguoi choi khac danh (jump reset).",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.jumpreset.JumpResetClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
